@@ -8,6 +8,8 @@ Aquí, la vida me llevó por otros caminos. Durante casi 18 años trabajé en ho
 
 **¿Qué puedo aportar a un equipo?** Experiencia real en el mundo laboral, madurez y compromiso, junto con conocimientos técnicos renovados. Creo que esa combinación tiene mucho valor. Mi objetivo es aportar desde el primer día, ayudar a **proteger sistemas** y contribuir a que los entornos digitales sean **más seguros y fiables**.
 
+> *"I am not starting from zero. I am building on my previous experience."* ✨
+
 ---
 
 ### 🚀 Mi Enfoque Actual
